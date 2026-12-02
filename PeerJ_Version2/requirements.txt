@@ -1,0 +1,5 @@
+torch>=2.0
+sentencepiece>=0.1.99
+morfessor>=2.0.6
+sacrebleu>=2.3.0
+tqdm>=4.65.0

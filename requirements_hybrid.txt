@@ -1,0 +1,17 @@
+torch>=2.0
+sentencepiece>=0.1.99
+morfessor>=2.0.6
+sacrebleu>=2.3.0
+tqdm>=4.65.0
+numpy
+scipy
+nltk                    # METEOR, NLTK BLEU
+pandas
+transformers>=4.40
+datasets>=2.18
+accelerate
+packaging
+huggingface_hub
+sentence-transformers   # LaBSE filtering in build_clean_corpus.py
+# optional: COMET scores
+# unbabel-comet>=2.2
