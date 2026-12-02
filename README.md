@@ -178,4 +178,4 @@ The notebooks contain the full configuration, progress checks, and statistical i
 
 ## DOI
 
-ClearDrop Consultants. (2026). *Morfessor-Backed Language Translation*. Zenodo. [https://doi.org/10.5281/zenodo.18518238](https://doi.org/10.5281/zenodo.18518238)
+Vincent Omwoma, ClearDrop Consultants. (2026). *Morfessor-Backed Language Translation*. Zenodo. [https://doi.org/10.5281/zenodo.18518238](https://doi.org/10.5281/zenodo.18518238)
